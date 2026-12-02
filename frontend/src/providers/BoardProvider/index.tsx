@@ -99,12 +99,19 @@ export const BoardProvider: FC<BoardProviderProps> = ({
   const { data: documentsData } = useGetDocumentsQuery("stub");
   const { behaviours, isLoading: isLoadingBehaviours } = useEntcoreBehaviours();
 
+  // Les comportements « entcore » sont chargés par script : `behaviours` vaut null tant que le chargement n'est pas
+  // terminé. L'initialisation de l'ouverture en ligne (module « lool ») ne doit donc partir qu'ensuite, sans quoi la
+  // page lève « Cannot read properties of null (reading 'applicationsBehaviours') » au premier rendu.
+  // Ex. : ouverture d'un tableau avec un document Word → init() part une seule fois, une fois les scripts chargés.
   const initLool = async () => {
-    await behaviours.applicationsBehaviours["lool"].init();
+    await behaviours?.applicationsBehaviours?.["lool"]?.init?.();
   };
 
   useEffect(() => {
-    initLool();
+    if (isLoadingBehaviours) return;
+    initLool().catch(() => {
+      // L'ouverture en ligne est facultative : un échec d'init ne doit pas casser l'affichage du tableau.
+    });
   }, [isLoadingBehaviours]);
 
   const [boardRights, setBoardRights] = useState<Record<
