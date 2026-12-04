@@ -89,7 +89,18 @@ export const ModalExplorer: FC<ModalExplorerProps> = ({ onboarding }) => {
               })}
             </Swiper>
           </DialogContent>
-          <DialogActions sx={actionStyle}>
+          <DialogActions
+          sx={{
+            ...actionStyle,
+            // Contraste RGAA : le bleu du thème (#2a9cc8) n'atteint que 3,14:1 sur blanc (4,5:1 requis).
+            "& .MuiButton-text, & .MuiButton-outlined": { color: "#1d7aa0" },
+            "& .MuiButton-contained": {
+              backgroundColor: "#1d7aa0",
+              color: "#fff",
+              "&:hover": { backgroundColor: "#16607f" },
+            },
+          }}
+        >
             <Button
               variant="text"
               color="primary"
