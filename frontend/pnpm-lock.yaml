@@ -228,7 +228,7 @@ importers:
         version: 6.0.0(@testing-library/dom@9.3.4)
       '@vitejs/plugin-react':
         specifier: 4.1.0
-        version: 4.1.0(vite@6.4.4(@types/node@20.8.5)(sass@1.107.1))
+        version: 4.1.0(vite@6.4.5(@types/node@20.8.5)(sass@1.107.1))
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -293,11 +293,11 @@ importers:
         specifier: ^8.21.0
         version: 8.69.0(eslint@9.39.5)(typescript@5.2.2)
       vite:
-        specifier: 6.4.4
-        version: 6.4.4(@types/node@20.8.5)(sass@1.107.1)
+        specifier: 6.4.5
+        version: 6.4.5(@types/node@20.8.5)(sass@1.107.1)
       vite-tsconfig-paths:
         specifier: 4.2.1
-        version: 4.2.1(typescript@5.2.2)(vite@6.4.4(@types/node@20.8.5)(sass@1.107.1))
+        version: 4.2.1(typescript@5.2.2)(vite@6.4.5(@types/node@20.8.5)(sass@1.107.1))
       vitest:
         specifier: 0.34.6
         version: 0.34.6(happy-dom@12.9.1)(sass@1.107.1)
@@ -5424,8 +5424,8 @@ packages:
       terser:
         optional: true
 
-  vite@6.4.4:
-    resolution: {integrity: sha512-xGjU/SyjeNyb0E4KxXBvYz/1C+3JXuujvf2hXNOtnlcE+58o5ajd9N2/n2VhkiJvpCP2qQasnUpx5PXNeI+p1Q==}
+  vite@6.4.5:
+    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -7679,14 +7679,14 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@vitejs/plugin-react@4.1.0(vite@6.4.4(@types/node@20.8.5)(sass@1.107.1))':
+  '@vitejs/plugin-react@4.1.0(vite@6.4.5(@types/node@20.8.5)(sass@1.107.1))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.7)
       '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.7)
       '@types/babel__core': 7.20.5
       react-refresh: 0.14.2
-      vite: 6.4.4(@types/node@20.8.5)(sass@1.107.1)
+      vite: 6.4.5(@types/node@20.8.5)(sass@1.107.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -11281,13 +11281,13 @@ snapshots:
       - supports-color
       - terser
 
-  vite-tsconfig-paths@4.2.1(typescript@5.2.2)(vite@6.4.4(@types/node@20.8.5)(sass@1.107.1)):
+  vite-tsconfig-paths@4.2.1(typescript@5.2.2)(vite@6.4.5(@types/node@20.8.5)(sass@1.107.1)):
     dependencies:
       debug: 4.4.3
       globrex: 0.1.2
       tsconfck: 2.1.2(typescript@5.2.2)
     optionalDependencies:
-      vite: 6.4.4(@types/node@20.8.5)(sass@1.107.1)
+      vite: 6.4.5(@types/node@20.8.5)(sass@1.107.1)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -11302,7 +11302,7 @@ snapshots:
       fsevents: 2.3.3
       sass: 1.107.1
 
-  vite@6.4.4(@types/node@20.8.5)(sass@1.107.1):
+  vite@6.4.5(@types/node@20.8.5)(sass@1.107.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
